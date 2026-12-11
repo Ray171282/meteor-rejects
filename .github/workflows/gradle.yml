@@ -1,4 +1,4 @@
-name: Build 26.2
+name: Build 26.2 test
 on:
   push:
     branches: [port-26.2]
@@ -17,3 +17,4 @@ jobs:
         with:
           name: meteor-rejects-26.2
           path: build/libs/*.jar
+          
